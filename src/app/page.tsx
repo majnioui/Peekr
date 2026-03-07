@@ -11,23 +11,6 @@ interface PreviewResult {
   originalUrl: string;
 }
 
-const features = [
-  {
-    icon: "🛡️",
-    title: "No iframes",
-    desc: "Bypasses all X-Frame-Options and CSP restrictions",
-  },
-  {
-    icon: "🔒",
-    title: "Sandboxed",
-    desc: "Code never runs in your browser — only on the server",
-  },
-  {
-    icon: "⚡",
-    title: "Fast previews",
-    desc: "Full-page screenshots in seconds with a real browser",
-  },
-];
 
 export default function Home() {
   const [url, setUrl] = useState("");
@@ -106,19 +89,6 @@ export default function Home() {
             LinkGuard
           </span>
         </div>
-        <div
-          style={{
-            fontSize: "0.78rem",
-            color: "#6366f1",
-            fontWeight: 600,
-            background: "rgba(99,102,241,0.1)",
-            padding: "5px 14px",
-            borderRadius: 999,
-            border: "1px solid rgba(99,102,241,0.25)",
-          }}
-        >
-          🟢 Safe Preview Mode
-        </div>
       </header>
 
       {/* Hero */}
@@ -142,7 +112,7 @@ export default function Home() {
             letterSpacing: "0.03em",
           }}
         >
-          <span>✨</span> Powered by headless Chromium — no iframes, ever
+          <span>✨</span> Powered by headless Chromium
         </div>
 
         <h1
@@ -171,8 +141,8 @@ export default function Home() {
             margin: "0 auto 40px",
           }}
         >
-          Paste a link someone sent you in-game. We&apos;ll open it inside a secure
-          server-side browser and give you a screenshot — no risks to your device.
+          Paste a link someone sent you. We&apos;ll open it inside a secure
+          server-side browser and give you a screenshot - no risks to your device.
         </p>
 
         {/* URL Input Form */}
@@ -212,32 +182,6 @@ export default function Home() {
         </form>
       </section>
 
-      {/* Feature Pills */}
-      <section className="relative z-10 max-w-3xl mx-auto px-6 pb-14">
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
-            gap: 12,
-          }}
-        >
-          {features.map((f) => (
-            <div key={f.title} className="feature-card">
-              <span style={{ fontSize: "1.5rem" }}>{f.icon}</span>
-              <div>
-                <div
-                  style={{ fontWeight: 600, fontSize: "0.88rem", color: "#f0f4ff" }}
-                >
-                  {f.title}
-                </div>
-                <div style={{ fontSize: "0.76rem", color: "#8892a4", marginTop: 2 }}>
-                  {f.desc}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* Loading Skeleton */}
       {loading && (
@@ -454,7 +398,7 @@ export default function Home() {
           borderTop: "1px solid rgba(255,255,255,0.04)",
         }}
       >
-        LinkGuard • Safe link previews for gamers ⚔️
+        LinkGuard • Safe link previews for gamers ⚔️ • Mo
       </footer>
     </main>
   );

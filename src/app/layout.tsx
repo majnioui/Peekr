@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LinkGuard — Safe Link Previewer for Gamers",
+  title: "LinkGuard - Safe Link Previewer for Gamers",
   description:
     "Paste any link and preview it safely. Our server-side browser captures a screenshot so no scripts ever run on your device. Perfect for gamers receiving links from strangers.",
 };
