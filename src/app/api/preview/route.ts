@@ -89,7 +89,7 @@ export async function GET(req: NextRequest) {
     const screenshotBuffer = await page.screenshot({
       type: "jpeg",
       quality: 85,
-      fullPage: false,
+      fullPage: true,
     });
 
     const base64 = Buffer.from(screenshotBuffer).toString("base64");
