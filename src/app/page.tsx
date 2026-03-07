@@ -185,7 +185,7 @@ export default function Home() {
 
       {/* Loading Skeleton */}
       {loading && (
-        <section className="relative z-10 max-w-5xl mx-auto px-6 pb-20">
+        <section className="relative z-10 max-w-[95%] mx-auto px-6 pb-20">
           <div className="result-panel">
             <div className="result-panel-header">
               <div className="browser-dots">
@@ -262,7 +262,7 @@ export default function Home() {
       {result && !loading && (
         <section
           ref={resultRef}
-          className="relative z-10 max-w-5xl mx-auto px-6 pb-24"
+          className="relative z-10 max-w-[95%] mx-auto px-6 pb-24"
           style={{ animation: "fadeSlideUp 0.4s ease" }}
         >
           <div className="result-panel">
@@ -297,7 +297,7 @@ export default function Home() {
                 alt={`Screenshot of ${result.finalUrl}`}
                 width={1440}
                 height={900}
-                style={{ width: "100%", height: "auto", display: "block", maxHeight: 600, objectFit: "cover", objectPosition: "top" }}
+                style={{ width: "100%", height: "auto", display: "block", maxHeight: 1200, objectFit: "cover", objectPosition: "top" }}
                 unoptimized
               />
             </div>
