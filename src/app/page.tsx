@@ -86,7 +86,7 @@ export default function Home() {
               color: "#f0f4ff",
             }}
           >
-            LinkGuard
+            Peekr
           </span>
         </div>
       </header>
@@ -398,7 +398,7 @@ export default function Home() {
           borderTop: "1px solid rgba(255,255,255,0.04)",
         }}
       >
-        LinkGuard • Safe link previews for gamers ⚔️ • Mo
+        © 2026 Peekr
       </footer>
     </main>
   );
