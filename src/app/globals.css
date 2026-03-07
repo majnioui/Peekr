@@ -2,16 +2,16 @@
 @import "tailwindcss";
 
 :root {
-  --bg-primary: #080c14;
-  --bg-secondary: #0e1520;
-  --bg-card: #111827;
-  --accent-1: #6366f1;
-  --accent-2: #8b5cf6;
-  --accent-glow: rgba(99, 102, 241, 0.4);
-  --text-primary: #f0f4ff;
-  --text-secondary: #8892a4;
-  --border-subtle: rgba(99, 102, 241, 0.2);
-  --glass-bg: rgba(14, 21, 32, 0.85);
+  --bg-primary: #05080a;
+  --bg-secondary: #0a1114;
+  --bg-card: #0d161a;
+  --accent-1: #2dd4bf;
+  --accent-2: #0d9488;
+  --accent-glow: rgba(45, 212, 191, 0.4);
+  --text-primary: #e6fcf5;
+  --text-secondary: #718a8d;
+  --border-subtle: rgba(45, 212, 191, 0.2);
+  --glass-bg: rgba(10, 17, 20, 0.85);
 }
 
 * {
@@ -33,8 +33,8 @@ body {
 /* Animated grid background */
 .bg-grid {
   background-image:
-    linear-gradient(rgba(99, 102, 241, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(99, 102, 241, 0.07) 1px, transparent 1px);
+    linear-gradient(rgba(45, 212, 191, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.05) 1px, transparent 1px);
   background-size: 60px 60px;
 }
 
@@ -48,7 +48,7 @@ body {
   height: 600px;
   background: radial-gradient(
     ellipse at center,
-    rgba(99, 102, 241, 0.18) 0%,
+    rgba(45, 212, 191, 0.15) 0%,
     transparent 70%
   );
   pointer-events: none;
@@ -111,13 +111,13 @@ body {
     transform 0.15s,
     box-shadow 0.2s;
   white-space: nowrap;
-  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+  box-shadow: 0 4px 20px rgba(45, 212, 191, 0.4);
 }
 
 .preview-btn:hover:not(:disabled) {
   opacity: 0.9;
   transform: translateY(-1px);
-  box-shadow: 0 8px 30px rgba(99, 102, 241, 0.55);
+  box-shadow: 0 8px 30px rgba(45, 212, 191, 0.55);
 }
 
 .preview-btn:active:not(:disabled) {

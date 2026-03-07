@@ -66,17 +66,23 @@ export default function Home() {
           <div
             className="glow-pulse"
             style={{
-              width: 36,
-              height: 36,
+              width: 42,
+              height: 42,
               borderRadius: 10,
-              background: "linear-gradient(135deg, #6366f1, #8b5cf6)",
+              background: "linear-gradient(135deg, #2dd4bf, #0d9488)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               fontSize: 18,
             }}
           >
-            🔍
+            <Image
+              src="/logo.png"
+              alt="Peekr Logo"
+              width={34}
+              height={34}
+              style={{ objectFit: 'contain' }}
+            />
           </div>
           <span
             style={{
@@ -101,13 +107,13 @@ export default function Home() {
             display: "inline-flex",
             alignItems: "center",
             gap: 8,
-            background: "rgba(99,102,241,0.12)",
-            border: "1px solid rgba(99,102,241,0.28)",
+            background: "rgba(45, 212, 191, 0.1)",
+            border: "1px solid rgba(45, 212, 191, 0.25)",
             borderRadius: 999,
             padding: "6px 18px",
             fontSize: "0.78rem",
             fontWeight: 600,
-            color: "#a5b4fc",
+            color: "#5eead4",
             marginBottom: 24,
             letterSpacing: "0.03em",
           }}
@@ -122,7 +128,7 @@ export default function Home() {
             fontWeight: 800,
             lineHeight: 1.12,
             marginBottom: 20,
-            background: "linear-gradient(135deg, #f0f4ff 0%, #a5b4fc 60%, #8b5cf6 100%)",
+            background: "linear-gradient(135deg, #e6fcf5 0%, #2dd4bf 60%, #0d9488 100%)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
           }}
@@ -210,10 +216,10 @@ export default function Home() {
           <p
             style={{
               textAlign: "center",
-              color: "#6366f1",
-              fontSize: "0.85rem",
-              marginTop: 16,
-              fontWeight: 500,
+            color: "#2dd4bf",
+            fontSize: "0.85rem",
+            marginTop: 16,
+            fontWeight: 500,
             }}
           >
             🖥️ A real browser is loading this page on our server…
@@ -348,14 +354,14 @@ export default function Home() {
                   alignItems: "center",
                   gap: 7,
                   padding: "10px 20px",
-                  background: "linear-gradient(135deg, #6366f1, #8b5cf6)",
-                  color: "white",
+                  background: "linear-gradient(135deg, #2dd4bf, #0d9488)",
+                  color: "#05080a",
                   borderRadius: 10,
                   fontSize: "0.85rem",
-                  fontWeight: 600,
+                  fontWeight: 700,
                   textDecoration: "none",
                   transition: "opacity 0.2s, box-shadow 0.2s",
-                  boxShadow: "0 4px 18px rgba(99,102,241,0.4)",
+                  boxShadow: "0 4px 18px rgba(45, 212, 191, 0.4)",
                 }}
                 onMouseEnter={(e) => {
                   (e.currentTarget as HTMLAnchorElement).style.opacity = "0.85";
@@ -374,9 +380,9 @@ export default function Home() {
               margin: "16px auto 0",
               textAlign: "center",
               fontSize: "0.78rem",
-              color: "#6892a4",
-              background: "rgba(99,102,241,0.06)",
-              border: "1px solid rgba(99,102,241,0.15)",
+              color: "#5eead4",
+              background: "rgba(45, 212, 191, 0.05)",
+              border: "1px solid rgba(45, 212, 191, 0.15)",
               borderRadius: 10,
               padding: "10px 18px",
               maxWidth: 480,
